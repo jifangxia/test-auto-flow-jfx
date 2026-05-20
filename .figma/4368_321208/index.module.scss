@@ -1,0 +1,51 @@
+* {
+  box-sizing: border-box;
+}
+
+.tomato {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  border: 2px solid #e6e6e6;
+  border-radius: 24px;
+  background: #fafaf5;
+  padding-bottom: 26px;
+  width: 395px;
+  height: 444px;
+  overflow: hidden;
+
+  .edONeilAvvdZlhDowAUn {
+    margin-left: -2px;
+    width: 395px;
+    height: 296px;
+  }
+
+  .heirloomTomato {
+    margin: 24px 0px 0px 22px;
+    line-height: 26px;
+    letter-spacing: 0;
+    color: #000000;
+    font-family: Inter, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+  }
+
+  .a599Lb {
+    margin: 4px 0px 0px 22px;
+    line-height: 26px;
+    letter-spacing: 0;
+    color: #426b1f;
+    font-family: Inter, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+  }
+
+  .grownInSanJuanCapist {
+    margin: 16px 0px 0px 22px;
+    line-height: 24px;
+    letter-spacing: 0;
+    color: #6d6d6d;
+    font-family: Inter, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+    font-size: 16px;
+  }
+}
