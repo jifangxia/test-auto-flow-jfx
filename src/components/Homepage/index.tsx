@@ -33,7 +33,7 @@ const Homepage = () => {
       </section>
 
       <section className={styles.believeSection}>
-        <p className={styles.wHatwebelieve}>WHAT WE BELIEVE</p>
+        <p className={styles.wHatwebelieve}>WHAT WE BELIEVE 啦啦啦</p>
         <p className={styles.weBelieveInProduceTa}>
           We believe in produce. Tasty produce. Produce like:
           <br />
